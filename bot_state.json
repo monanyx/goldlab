@@ -176,13 +176,13 @@
    "size_zero": 0,
    "invalid_levels": 0
   },
-  "last_time": "2026-11-30T21:00:00+00:00"
+  "last_time": "2026-11-30T21:15:00+00:00"
  },
  "mode": "paper",
  "strategy": "london_breakout",
  "halted": false,
  "telegram_offset": 917853745,
- "summary_sent_for": "2026-11-27",
+ "summary_sent_for": "2026-11-30",
  "days": {
   "2026-11-11": {
    "signals": 2,
