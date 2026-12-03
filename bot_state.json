@@ -1,7 +1,34 @@
 {
  "engine": {
   "equity": 10050.90502303571,
-  "pending": [],
+  "pending": [
+   {
+    "side": 1,
+    "kind": "stop",
+    "price": 3695.6711896785714,
+    "stop_price": null,
+    "stop_dist": 59.00571967857144,
+    "target_price": null,
+    "target_r": 1.5,
+    "expires": "2026-12-03T11:00:00+00:00",
+    "group": "lb20261203",
+    "tag": "long_break",
+    "reason": "Break above Asia range 3636.67-3690.21 (width 53.54 = 0.49x daily ATR); London-open breakout, valid until 11:00 UTC"
+   },
+   {
+    "side": -1,
+    "kind": "stop",
+    "price": 3631.1999103214284,
+    "stop_price": null,
+    "stop_dist": 59.00571967857144,
+    "target_price": null,
+    "target_r": 1.5,
+    "expires": "2026-12-03T11:00:00+00:00",
+    "group": "lb20261203",
+    "tag": "short_break",
+    "reason": "Break below Asia range 3636.67-3690.21 (width 53.54 = 0.49x daily ATR); London-open breakout, valid until 11:00 UTC"
+   }
+  ],
   "pos": null,
   "day": "2026-12-03T00:00:00",
   "day_start_equity": 10050.90502303571,
@@ -216,7 +243,7 @@
    "size_zero": 0,
    "invalid_levels": 0
   },
-  "last_time": "2026-12-03T07:30:00+00:00"
+  "last_time": "2026-12-03T07:45:00+00:00"
  },
  "mode": "paper",
  "strategy": "london_breakout",
@@ -224,10 +251,6 @@
  "telegram_offset": 917853745,
  "summary_sent_for": "2026-12-02",
  "days": {
-  "2026-11-13": {
-   "signals": 2,
-   "rules": {}
-  },
   "2026-11-16": {
    "signals": 2,
    "rules": {}
@@ -277,6 +300,10 @@
    "rules": {}
   },
   "2026-12-02": {
+   "signals": 2,
+   "rules": {}
+  },
+  "2026-12-03": {
    "signals": 2,
    "rules": {}
   }
