@@ -1,39 +1,31 @@
 {
  "engine": {
   "equity": 10095.201855999996,
-  "pending": [
-   {
-    "side": 1,
-    "kind": "stop",
-    "price": 3755.5148970714285,
-    "stop_price": null,
-    "stop_dist": 55.04771707142853,
-    "target_price": null,
-    "target_r": 1.5,
-    "expires": "2026-12-14T11:00:00+00:00",
-    "group": "lb20261214",
-    "tag": "long_break",
-    "reason": "Break above Asia range 3700.47-3749.85 (width 49.38 = 0.44x daily ATR); London-open breakout, valid until 11:00 UTC"
-   },
-   {
-    "side": -1,
-    "kind": "stop",
-    "price": 3694.7978129285716,
-    "stop_price": null,
-    "stop_dist": 55.04771707142853,
-    "target_price": null,
-    "target_r": 1.5,
-    "expires": "2026-12-14T11:00:00+00:00",
-    "group": "lb20261214",
-    "tag": "short_break",
-    "reason": "Break below Asia range 3700.47-3749.85 (width 49.38 = 0.44x daily ATR); London-open breakout, valid until 11:00 UTC"
-   }
-  ],
-  "pos": null,
+  "pending": [],
+  "pos": {
+   "trade_date": "2026-12-14T00:00:00",
+   "side": -1,
+   "entry_time": "2026-12-14T08:00:00+00:00",
+   "entry_price": 3694.5728129285717,
+   "stop": 3749.84553,
+   "target": 3612.226237321429,
+   "units": 1.0,
+   "risk_usd": 55.49771707142827,
+   "tag": "short_break",
+   "reason": "Break below Asia range 3700.47-3749.85 (width 49.38 = 0.44x daily ATR); London-open breakout, valid until 11:00 UTC",
+   "exit_time": null,
+   "exit_price": null,
+   "exit_reason": "",
+   "costs_usd": 0.22499999999999998,
+   "swap_usd": 0.0,
+   "pnl_usd": 0.0,
+   "r_multiple": 0.0,
+   "equity_after": 0.0
+  },
   "day": "2026-12-14T00:00:00",
   "day_start_equity": 10095.201855999996,
   "day_pnl": 0.0,
-  "day_trades": 0,
+  "day_trades": 1,
   "trades": [
    {
     "trade_date": "2026-10-12T00:00:00",
@@ -283,7 +275,7 @@
    "size_zero": 0,
    "invalid_levels": 0
   },
-  "last_time": "2026-12-14T07:45:00+00:00"
+  "last_time": "2026-12-14T08:00:00+00:00"
  },
  "mode": "paper",
  "strategy": "london_breakout",
