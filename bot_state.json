@@ -3,7 +3,7 @@
   "equity": 10206.109355785711,
   "pending": [],
   "pos": null,
-  "day": "2026-12-17T00:00:00",
+  "day": "2026-12-18T00:00:00",
   "day_start_equity": 10206.109355785711,
   "day_pnl": 0.0,
   "day_trades": 0,
@@ -296,7 +296,7 @@
    "size_zero": 0,
    "invalid_levels": 0
   },
-  "last_time": "2026-12-17T21:45:00+00:00"
+  "last_time": "2026-12-17T22:00:00+00:00"
  },
  "mode": "paper",
  "strategy": "london_breakout",
