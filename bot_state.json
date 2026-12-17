@@ -1,34 +1,7 @@
 {
  "engine": {
   "equity": 10206.109355785711,
-  "pending": [
-   {
-    "side": 1,
-    "kind": "stop",
-    "price": 3692.635952035714,
-    "stop_price": null,
-    "stop_dist": 36.72983203571424,
-    "target_price": null,
-    "target_r": 1.5,
-    "expires": "2026-12-17T11:00:00+00:00",
-    "group": "lb20261217",
-    "tag": "long_break",
-    "reason": "Break above Asia range 3655.91-3687.32 (width 31.41 = 0.30x daily ATR); London-open breakout, valid until 11:00 UTC"
-   },
-   {
-    "side": -1,
-    "kind": "stop",
-    "price": 3650.585797964286,
-    "stop_price": null,
-    "stop_dist": 36.72983203571424,
-    "target_price": null,
-    "target_r": 1.5,
-    "expires": "2026-12-17T11:00:00+00:00",
-    "group": "lb20261217",
-    "tag": "short_break",
-    "reason": "Break below Asia range 3655.91-3687.32 (width 31.41 = 0.30x daily ATR); London-open breakout, valid until 11:00 UTC"
-   }
-  ],
+  "pending": [],
   "pos": null,
   "day": "2026-12-17T00:00:00",
   "day_start_equity": 10206.109355785711,
@@ -323,7 +296,7 @@
    "size_zero": 0,
    "invalid_levels": 0
   },
-  "last_time": "2026-12-17T10:45:00+00:00"
+  "last_time": "2026-12-17T11:00:00+00:00"
  },
  "mode": "paper",
  "strategy": "london_breakout",
