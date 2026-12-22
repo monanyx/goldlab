@@ -1,30 +1,11 @@
 {
  "engine": {
-  "equity": 10254.92730692857,
+  "equity": 10218.619989499999,
   "pending": [],
-  "pos": {
-   "trade_date": "2026-12-22T00:00:00",
-   "side": -1,
-   "entry_time": "2026-12-22T10:15:00+00:00",
-   "entry_price": 3584.1161212857146,
-   "stop": 3627.80741,
-   "target": 3519.1416882142867,
-   "units": 2.0,
-   "risk_usd": 87.8325774285704,
-   "tag": "short_break",
-   "reason": "Break below Asia range 3589.38-3627.81 (width 38.43 = 0.38x daily ATR); London-open breakout, valid until 11:00 UTC",
-   "exit_time": null,
-   "exit_price": null,
-   "exit_reason": "",
-   "costs_usd": 0.44999999999999996,
-   "swap_usd": 0.0,
-   "pnl_usd": 0.0,
-   "r_multiple": 0.0,
-   "equity_after": 0.0
-  },
+  "pos": null,
   "day": "2026-12-22T00:00:00",
   "day_start_equity": 10254.92730692857,
-  "day_pnl": 0.0,
+  "day_pnl": -36.30731742857097,
   "day_trades": 1,
   "trades": [
    {
@@ -326,6 +307,26 @@
     "pnl_usd": 48.817951142857964,
     "r_multiple": 0.4883484367339732,
     "equity_after": 10254.92730692857
+   },
+   {
+    "trade_date": "2026-12-22T00:00:00",
+    "side": -1,
+    "entry_time": "2026-12-22T10:15:00+00:00",
+    "entry_price": 3584.1161212857146,
+    "stop": 3627.80741,
+    "target": 3519.1416882142867,
+    "units": 2.0,
+    "risk_usd": 87.8325774285704,
+    "tag": "short_break",
+    "reason": "Break below Asia range 3589.38-3627.81 (width 38.43 = 0.38x daily ATR); London-open breakout, valid until 11:00 UTC",
+    "exit_time": "2026-12-22T16:00:00+00:00",
+    "exit_price": 3602.26978,
+    "exit_reason": "session_end",
+    "costs_usd": 0.8999999999999999,
+    "swap_usd": 0.0,
+    "pnl_usd": -36.30731742857097,
+    "r_multiple": -0.4133696003410328,
+    "equity_after": 10218.619989499999
    }
   ],
   "blocked": {
@@ -335,7 +336,7 @@
    "size_zero": 0,
    "invalid_levels": 0
   },
-  "last_time": "2026-12-22T15:45:00+00:00"
+  "last_time": "2026-12-22T16:00:00+00:00"
  },
  "mode": "paper",
  "strategy": "london_breakout",
